@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.center {
+  text-align: center;
+  color: red;
+}
+.kseniia{
+    color:aquamarine;
+    background-color: burlywood;
+}
+table, th, td {
+  border: 1px solid blue;
+  border-collapse: collapse;
+  border-radius: 12px;
+  padding: 15px;
+}
+th, td {
+  padding-top: 10px;
+  padding-bottom: 20px;
+  padding-left: 30px;
+  padding-right: 40px;
+}
+table {
+  border-spacing: 30px;
+}
+
+</style>
+</head>
+<body>
+
+<h2>Згортання меж</h2>
+<p>Якщо ви хочете, щоб межі згортались в одну, додайте CSS властивість border-collapse.</p>
+
+<table style="width:100%">
+  <tr>
+    <th> <img src="19.03.image.png" alt="Image" style="width: 50%;"> </th>
+    <th><table style="width:100%">
+  <tr>
+    <th class="center">Ім’я</th>
+    <th class="kseniia">Вік</th>
+    <th colspan ="2" rowspan="2">Email</th>
+    <th>6</th>
+  </tr>
+  <tr>
+    <td colspan="2" rowspan="3">Jill</td>
+    <td>6</td>
+    
+  </tr>
+  <tr>
+    <td>Eve</td>
+    <td rowspan ="2">Jackson</td>
+    <td>6</td>
+  </tr>
+  <tr class="kseniia">
+    <td> kriss</td>
+    <td>6</td>
+    
+  </tr>
+</table>
+</th>
+    
+  </tr>
+  
+</table>
+<style>
+table, td, th {
+  border: 1px solid black;
+}
+
+table {
+  border-collapse: collapse;
+  width: 50%;
+}
+
+td {
+  text-align: center;
+}
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+.vertical{
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+p.solid{
+  border-style: solid;
+}
+.vikno{
+  color: black;
+  background-color: grey;
+}
+tr:hover {background-color: lightgray;}
+.circle{
+  text-align:left;
+  color: pink;
+}
+</style>
+</head>
+<body>
+<h2>Розклад занять</h2>
+<table class="solid" style="width:100%">
+  <tr>
+    <td colspan="8">Матем.методи прогноз.в  економ. <br> доц.Якімова<br> <p class="circle"> за вибором</p></td>
+    <td class ="vikno" rowspan="6"><b>В<br>І<br>В<br>Т<br>О<br>Р<br>О<br>К</b> </td>
+    <td class ="vikno" colspan="2">I <br> пара </td>
+    <td class ="vikno" colspan="2"> 8:00    9:20</td>
+  </tr>
+  <tr>
+    <td colspan="8">Вікно</td>
+    <td class ="vikno" colspan="2"> II пара</td>
+    <td class ="vikno" colspan="2"> 9:30    10:50</td>
+  </tr>
+  <tr>
+    <td colspan="8">Вікно</td>
+    <td class ="vikno" colspan="2"> III пара</td>
+    <td class ="vikno" colspan="2"> 11:20   12:40</td>
+  </tr>
+  <tr>
+    <td colspan="8">Статичне програмування <br>Страхов<br> <p class="circle"> за вибором</p> л</td>
+    <td class ="vikno" colspan="2">IV пара</td>
+    <td class ="vikno" cclass ="vikno"olspan="2"> 12:50   14:10</td>
+  </tr>
+  <tr>
+    <td colspan="8">Вікно</td>
+    <td class ="vikno" colspan="2">V пара</td>
+    <td class ="vikno" colspan="2"> 14:20   15:40</td>
+  </tr>
+  <tr>
+    <td colspan="8">Методика викладання інформатики <br>ст. викл. Толкачов А.В<br> <p class="circle"> за вибором</p></td>
+    <td class ="vikno" colspan="2">VI пара</td>
+    <td class ="vikno" colspan="2"> 15:50   17:10</td>
+  </tr>
+
+</table>
+
+</body>
+</html>
